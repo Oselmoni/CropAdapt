@@ -1,5 +1,4 @@
 library(vcfppR)
-library(openxlsx)
 library(terra)
 source('SCRIPTS/custom_R_functions.R')
 library(randomForest)

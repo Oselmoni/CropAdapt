@@ -9,6 +9,9 @@
    viewBox="0 0 861.41858 849.0011"
    sodipodi:docname="REPETITIONS_PLOT.svg"
    inkscape:version="1.4.3 (0d15f75, 2025-12-25)"
+   inkscape:export-filename="REPETITIONS_PLOT.png"
+   inkscape:export-xdpi="300"
+   inkscape:export-ydpi="300"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns:xlink="http://www.w3.org/1999/xlink"
@@ -23,14 +26,14 @@
      inkscape:pageopacity="0.0"
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
-     inkscape:zoom="3.1215476"
-     inkscape:cx="723.99985"
-     inkscape:cy="145.2805"
-     inkscape:window-width="1190"
-     inkscape:window-height="1186"
+     inkscape:zoom="1.4873245"
+     inkscape:cx="406.09833"
+     inkscape:cy="421.22616"
+     inkscape:window-width="2560"
+     inkscape:window-height="1382"
      inkscape:window-x="0"
      inkscape:window-y="30"
-     inkscape:window-maximized="0"
+     inkscape:window-maximized="1"
      inkscape:current-layer="g1" />
   <defs
      id="defs1">
@@ -7358,6 +7361,14 @@
        style="fill:none;stroke:#000000;stroke-width:0.75;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
        transform="matrix(1.3333333,0,0,-1.3333333,0,768)" />
     <path
+       id="path1488-3"
+       d="m 432.14474,792.16827 v 17.35902"
+       style="fill:none;stroke:#000000;stroke-width:1.65557;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1" />
+    <path
+       id="path1488-3-3"
+       d="m 273.05058,791.24265 v 17.35902"
+       style="fill:none;stroke:#000000;stroke-width:1.65557;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1" />
+    <path
        id="path1490"
        d="M 368.32,0.95 V -3.8"
        style="fill:none;stroke:#000000;stroke-width:0.75;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
@@ -7454,73 +7465,73 @@
        xml:space="preserve"
        x="494.38623"
        y="81.552406"
-       style="font-size:10.6667px;line-height:10.6667px;text-align:center;text-anchor:middle;white-space:pre;inline-size:91.4697;stroke-width:2.7529"
+       style="font-size:10.6667px;line-height:10.6667px;text-align:center;text-anchor:middle;white-space:pre;inline-size:91.4697;display:inline;stroke-width:2.7529"
        transform="translate(59.57344,2.4508858)"><tspan
          x="494.38623"
          y="81.552406"
-         id="tspan4"><tspan
+         id="tspan2"><tspan
    style="font-family:Helvetica"
-   id="tspan3">environmental </tspan>
+   id="tspan1">Environmental </tspan>
 </tspan><tspan
          x="494.38623"
          y="92.51731"
-         id="tspan6"><tspan
+         id="tspan29"><tspan
            style="font-family:Helvetica"
-           id="tspan5">range</tspan></tspan></text>
+           id="tspan28">range</tspan></tspan></text>
     <text
        id="text1778-2-4-5-3-7-8"
        xml:space="preserve"
        x="540.12109"
        y="81.552406"
-       style="font-size:10.6667px;line-height:10.6667px;text-align:end;text-anchor:end;white-space:pre;inline-size:91.4697;stroke-width:2.7529"
+       style="font-size:10.6667px;line-height:10.6667px;text-align:end;text-anchor:end;white-space:pre;inline-size:91.4697;display:inline;stroke-width:2.7529"
        transform="translate(-12.49041,-49.701149)"><tspan
          x="540.12109"
          y="81.552406"
-         id="tspan7">allele 
+         id="tspan30">Allele 
 </tspan><tspan
          x="540.12109"
          y="92.219109"
-         id="tspan8">frequency</tspan></text>
+         id="tspan31">frequency</tspan></text>
     <text
        id="text1778-2-4-5-3-7-8-8"
        xml:space="preserve"
        x="540.12109"
        y="81.552406"
-       style="font-size:10.6667px;line-height:10.6667px;text-align:end;text-anchor:end;white-space:pre;inline-size:91.4697;stroke-width:2.7529"
+       style="font-size:10.6667px;line-height:10.6667px;text-align:end;text-anchor:end;white-space:pre;inline-size:91.4697;display:inline;stroke-width:2.7529"
        transform="translate(-13.194947,-16.78083)"><tspan
          x="540.12109"
          y="81.552406"
-         id="tspan9">0%</tspan></text>
+         id="tspan32">0%</tspan></text>
     <text
        id="text1778-2-4-5-3-7-8-8-0"
        xml:space="preserve"
        x="540.12109"
        y="81.552406"
-       style="font-size:10.6667px;line-height:10.6667px;text-align:end;text-anchor:end;white-space:pre;inline-size:91.4697;stroke-width:2.7529"
+       style="font-size:10.6667px;line-height:10.6667px;text-align:end;text-anchor:end;white-space:pre;inline-size:91.4697;display:inline;stroke-width:2.7529"
        transform="translate(1.1647913,-8.2812002)"><tspan
          x="540.12109"
          y="81.552406"
-         id="tspan10">min</tspan></text>
+         id="tspan33">min</tspan></text>
     <text
        id="text1778-2-4-5-3-7-8-8-0-3"
        xml:space="preserve"
        x="540.12109"
        y="81.552406"
-       style="font-size:10.6667px;line-height:10.6667px;text-align:end;text-anchor:end;white-space:pre;inline-size:91.4697;stroke-width:2.7529"
+       style="font-size:10.6667px;line-height:10.6667px;text-align:end;text-anchor:end;white-space:pre;inline-size:91.4697;display:inline;stroke-width:2.7529"
        transform="translate(44.869549,-8.2557572)"><tspan
          x="540.12109"
          y="81.552406"
-         id="tspan11">max</tspan></text>
+         id="tspan34">max</tspan></text>
     <text
        id="text1778-2-4-5-3-7-8-8-2"
        xml:space="preserve"
        x="540.12109"
        y="81.552406"
-       style="font-size:10.6667px;line-height:10.6667px;text-align:end;text-anchor:end;white-space:pre;inline-size:91.4697;stroke-width:2.7529"
+       style="font-size:10.6667px;line-height:10.6667px;text-align:end;text-anchor:end;white-space:pre;inline-size:91.4697;display:inline;stroke-width:2.7529"
        transform="translate(-13.118603,-69.456533)"><tspan
          x="540.12109"
          y="81.552406"
-         id="tspan12">100%</tspan></text>
+         id="tspan35">100%</tspan></text>
     <text
        id="text1778-2-4-5-3-1"
        xml:space="preserve"
@@ -7885,7 +7896,23 @@
          id="tspan1500"
          x="98.413857"
          y="805.021"
-         style="font-size:16px;line-height:16px;stroke-width:2.69018">Bean</tspan></text>
+         style="font-size:16px;line-height:16px;stroke-width:2.69018">bean</tspan></text>
+    <text
+       id="text1778-2-9-6-4-88-1-0-5-1"
+       xml:space="preserve"
+       x="429.13681"
+       y="786.51923"
+       style="font-size:16px;line-height:16px;text-align:center;text-anchor:middle;white-space:pre;inline-size:71.6985;display:inline;stroke-width:2.69018"
+       transform="matrix(0.97721745,0,0,1.0233137,-35.574746,0.6547459)"><tspan
+         x="429.13681"
+         y="786.51923"
+         id="tspan37"><tspan
+   style="font-family:Helvetica"
+   id="tspan36">Tepary</tspan>
+</tspan><tspan
+         x="429.13681"
+         y="802.51928"
+         id="tspan38">bean</tspan></text>
     <text
        id="text1778-2-9-6-4-88-1-4-2"
        xml:space="preserve"
@@ -7990,25 +8017,25 @@
     <text
        id="text1778-2-9-6-4-88-1-0-5-9-1-7"
        xml:space="preserve"
-       x="-604.14417"
-       y="631.61646"
+       x="242.86745"
+       y="782.51819"
        style="font-size:16px;line-height:16px;stroke-width:2.60678"
-       transform="matrix(0.51336355,-0.79568666,0.88739009,0.57252904,0,0)"><tspan
+       transform="matrix(0.94681158,-0.01439433,0.0160533,1.0559323,0,0)"><tspan
          id="tspan1778-3-9-5-8-3-2-2-2-0-1-0"
          style="font-variant:normal;font-weight:normal;font-size:16px;line-height:16px;font-family:Helvetica;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2.60678"
-         x="-604.14417"
-         y="631.61646">Sorghum</tspan></text>
+         x="242.86745"
+         y="782.51819">Sorghum</tspan></text>
     <text
        id="text1778-2-9-6-4-88-1-0-5-9-1-7-9"
        xml:space="preserve"
-       x="-577.40997"
-       y="719.52594"
+       x="432.35324"
+       y="778.66479"
        style="font-size:16px;line-height:16px;stroke-width:2.60678"
-       transform="matrix(0.43511966,-0.8410293,0.9379585,0.48526748,0,0)"><tspan
+       transform="matrix(0.94692086,3.7731375e-4,-4.2078753e-4,1.0560543,0,0)"><tspan
          id="tspan1778-3-9-5-8-3-2-2-2-0-1-0-0"
          style="font-variant:normal;font-weight:normal;font-size:16px;line-height:16px;font-family:Helvetica;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2.60678"
-         x="-577.40997"
-         y="719.52594">Tomato</tspan></text>
+         x="432.35324"
+         y="778.66479">Tomato</tspan></text>
     <text
        id="text1778-2-9-6-4-88-1-4-2-7-5"
        xml:space="preserve"
@@ -8029,22 +8056,6 @@
          style="font-variant:normal;font-weight:normal;font-size:16px;line-height:16px;font-family:Helvetica;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2.7529"
          x="357.43335"
          y="787.37915">LA</tspan></text>
-    <text
-       id="text1778-2-9-6-4-88-1-0-5-9-9"
-       xml:space="preserve"
-       x="406.16333"
-       y="804.90497"
-       style="font-size:16px;line-height:16px;text-align:center;text-anchor:middle;stroke-width:2.7529"><tspan
-         id="tspan1501"
-         x="382.37427"
-         y="804.90497"><tspan
-           id="tspan1778-3-9-5-8-3-2-2-2-0-6"
-           style="font-variant:normal;font-weight:normal;font-size:16px;line-height:16px;font-family:Helvetica;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2.7529"
-           x="382.37427"
-           y="804.90497">Tepary</tspan></tspan><tspan
-         id="tspan1502"
-         x="382.37427"
-         y="820.90497">Bean</tspan></text>
     <text
        id="text1778-2-9-6-4-88-1-4-2-7-3"
        xml:space="preserve"
@@ -8088,12 +8099,12 @@
        transform="matrix(2.1574663,0,0,2.1574663,-115.26034,-206.54835)"><tspan
          x="4.1592369"
          y="391.4664"
-         id="tspan13">Volumetric soil<tspan
+         id="tspan39">Volumetric soil<tspan
    y="391.4664"
-   id="tspan14"> </tspan></tspan><tspan
+   id="tspan40"> </tspan></tspan><tspan
          x="4.1592369"
          y="398.8825"
-         id="tspan15">water</tspan></text>
+         id="tspan41">water</tspan></text>
     <path
        id="path69-3-2"
        d="M -98.307832,765.58291 V 514.43152"
@@ -8111,11 +8122,11 @@
        transform="matrix(2.1574663,0,0,2.1574663,-191.48218,-195.15069)"><tspan
          x="41.477062"
          y="243.20213"
-         id="tspan16">Mean diurnal
+         id="tspan42">Mean diurnal
 </tspan><tspan
          x="41.477062"
          y="250.61825"
-         id="tspan17">range</tspan></text>
+         id="tspan43">range</tspan></text>
     <text
        id="text99-4-8-0-6"
        xml:space="preserve"
@@ -8125,11 +8136,11 @@
        transform="matrix(2.1574663,0,0,2.1574663,-194.85202,-237.32434)"><tspan
          x="41.477062"
          y="243.20213"
-         id="tspan18">Growing
+         id="tspan44">Growing
 </tspan><tspan
          x="41.477062"
          y="250.61825"
-         id="tspan19">degree days
+         id="tspan45">degree days
 </tspan></text>
     <path
        id="path69-3-7-5"
@@ -8155,10 +8166,14 @@
        x="37.399368"
        y="316.27905"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.41611px;line-height:7.41611px;font-family:Helvetica;-inkscape-font-specification:Helvetica;text-align:end;text-anchor:end;white-space:pre;inline-size:98.1522;display:inline;stroke-width:1.33333"
-       transform="matrix(2.1574663,0,0,2.1574663,-184.35864,-189.83867)"><tspan
+       transform="matrix(2.1574663,0,0,2.1574663,-184.35864,-198.3809)"><tspan
          x="37.399368"
          y="316.27905"
-         id="tspan20">Precipitation seasonlity</tspan></text>
+         id="tspan46">Precipitation
+</tspan><tspan
+         x="37.399368"
+         y="323.69515"
+         id="tspan47"> seasonality</tspan></text>
     <path
        id="path69-3-7-5-6"
        d="M -98.446058,504.72983 V 471.90766"
@@ -8172,11 +8187,11 @@
        transform="matrix(2.1574663,0,0,2.1574663,-102.43796,-198.71245)"><tspan
          x="0.50749969"
          y="270.02609"
-         id="tspan21">Mean temp.
+         id="tspan48">Mean temp.
 </tspan><tspan
          x="0.50749969"
          y="277.44219"
-         id="tspan22">cold. quarter</tspan></text>
+         id="tspan49">cold. quarter</tspan></text>
     <path
        id="path69-3-4"
        d="M -99.136402,417.9886 V 356.13033"
@@ -8218,43 +8233,43 @@
        xml:space="preserve"
        x="540.12109"
        y="81.552406"
-       style="font-size:8px;line-height:8.00002px;text-align:end;text-anchor:end;white-space:pre;inline-size:91.4697;stroke-width:2.7529"
+       style="font-size:8px;line-height:8.00002px;text-align:end;text-anchor:end;white-space:pre;inline-size:91.4697;display:inline;stroke-width:2.7529"
        transform="rotate(-44.548603,462.79891,29.066779)"><tspan
          x="540.12109"
          y="81.552406"
-         id="tspan23">SNP1</tspan></text>
+         id="tspan50">SNP1</tspan></text>
     <text
        id="text1778-2-4-5-3-7-8-4-9"
        xml:space="preserve"
        x="540.12109"
        y="81.552406"
-       style="font-size:8px;line-height:8.00002px;text-align:end;text-anchor:end;white-space:pre;inline-size:91.4697;stroke-width:2.7529"
+       style="font-size:8px;line-height:8.00002px;text-align:end;text-anchor:end;white-space:pre;inline-size:91.4697;display:inline;stroke-width:2.7529"
        transform="rotate(-41.926708,489.44938,16.535178)"><tspan
          x="540.12109"
          y="81.552406"
-         id="tspan24">SNP2</tspan></text>
+         id="tspan51">SNP2</tspan></text>
     <text
        id="text1778-2-4-5-3-7-8-4-9-0"
        xml:space="preserve"
        x="540.12109"
        y="81.552406"
-       style="font-size:10.6667px;line-height:10.6667px;text-align:end;text-anchor:end;white-space:pre;inline-size:91.4697;stroke-width:2.7529"
+       style="font-size:10.6667px;line-height:10.6667px;text-align:end;text-anchor:end;white-space:pre;inline-size:91.4697;display:inline;stroke-width:2.7529"
        transform="rotate(0.48472901,-3201.3361,-1385.0442)"><tspan
          x="540.12109"
          y="81.552406"
-         id="tspan25">LFMM</tspan></text>
+         id="tspan52">LFMM</tspan></text>
     <text
        id="text1778-2-4-5-3-7-8-4-9-0-0"
        xml:space="preserve"
        x="540.12109"
        y="81.552406"
-       style="font-size:10.6667px;line-height:10.6667px;text-align:end;text-anchor:end;white-space:pre;inline-size:91.4697;stroke-width:2.7529"
+       style="font-size:10.6667px;line-height:10.6667px;text-align:end;text-anchor:end;white-space:pre;inline-size:91.4697;display:inline;stroke-width:2.7529"
        transform="matrix(0.86253026,0.00846002,-0.00729728,0.99996421,126.57972,24.919902)"><tspan
          x="540.12109"
          y="81.552406"
-         id="tspan26">τ approach<tspan
+         id="tspan53">τ approach<tspan
    y="81.552406"
-   id="tspan27"> </tspan></tspan></text>
+   id="tspan54"> </tspan></tspan></text>
     <g
        id="g1-1"
        transform="translate(-465.82792,-41.596572)">

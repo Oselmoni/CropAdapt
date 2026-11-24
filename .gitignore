@@ -4,7 +4,7 @@
 .Ruserdata
 slurmOutput
 *.Rproj
-DATA/RAW
+DATA/RAW/
 DATA/PROCESSED_VCF
 DATA/ENV/CONSENSUS_LC/*
 DATA/ENV/CONSENSUS_LC_Processed/*
@@ -13,7 +13,13 @@ DATA/ENV/SoilGrids/*
 DATA/ENV/SoilGrids_Processed/*
 DATA/ENV/GMRT/*
 DATA/ENV/ForPlotting/*
-DATA/ATHALIANA/RAW
+DATA/ATHALIANA/RAW/pheno_database/*
+DATA/ATHALIANA/RAW/1001genomes_snp-short-indel_only_ACGTN_v3.1.vcf.snpeff.gz
+DATA/ATHALIANA/RAW/Arabidopsis_thaliana.TAIR10.62.gff3
+DATA/ATHALIANA/RAW/AT*
+DATA/ATHALIANA/RAW/SupData_from_ExpositoAlonso_2019.xlsx
+DATA/META_RAW/barley/*
+DATA/META_RAW/barley/tpj15908-sup-0015-tabless1-s7.xlsx
 formoi
 .DS*
 DATA/ORTHOFINDER
