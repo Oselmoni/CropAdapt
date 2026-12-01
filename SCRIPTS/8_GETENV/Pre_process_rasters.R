@@ -1,5 +1,8 @@
 library(terra)
 
+#### Create output folders
+dir.create('DATA/ENV/SoilGrids_Processed/')
+dir.create('DATA/ENV/CONSENSUS_LC_Processed/')
 
 #### Reproject SoilGrids data
 lf = list.files('DATA/ENV/SoilGrids/')

@@ -7,7 +7,7 @@
 #SBATCH --wait
 
 ### gunzip vcf files
-for vcf in DATA/RAW/commonbean_la/628sample.Chr*.recode.vcf; do
+for vcf in DATA/RAW/commonbean_la; do
     bgzip -c $vcf > ${vcf}.gz
 done
 

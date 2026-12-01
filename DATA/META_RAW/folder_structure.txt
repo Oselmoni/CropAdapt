@@ -1,0 +1,37 @@
+DATA/META_RAW/barley:
+tpj15908-sup-0015-tabless1-s7.xlsx
+
+DATA/META_RAW/commonbean_la:
+41588_2019_546_MOESM3_ESM.xlsx
+
+DATA/META_RAW/commonbean_wr:
+Table 1.xlsx
+
+DATA/META_RAW/corn_la:
+EMLP passport information.xlsx
+
+DATA/META_RAW/corn_wr:
+41588_2022_1184_MOESM3_ESM(1).xlsx
+
+DATA/META_RAW/rice_la:
+41477_2020_659_MOESM4_ESM(1).xlsx
+
+DATA/META_RAW/rice_wr:
+TableS2.xls
+
+DATA/META_RAW/sorghum_la:
+Tables S1 to S21.xlsx
+
+DATA/META_RAW/soybean_la:
+12864_2022_8326_MOESM1_ESM(1).xlsx
+AnLab_1.5K.SampleIDs.txt
+
+DATA/META_RAW/soybean_wr:
+12864_2022_8326_MOESM1_ESM(1).xlsx
+AnLab_1.5K.SampleIDs.txt
+
+DATA/META_RAW/teparybean:
+tpg220363-sup-0002-tabless1-s10.xlsx
+
+DATA/META_RAW/tomato_wr:
+abiotic_environmental_data.xlsx

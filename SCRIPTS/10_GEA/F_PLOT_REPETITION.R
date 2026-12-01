@@ -65,6 +65,8 @@ for (og in TOPGENES$locus) {
   ## Isolate gene of interest
   tg = TOPGENES[TOPGENES$locus==og,]
   
+  ## extract type of gea
+  GEAT = tg$GEA
   
   
   ####
